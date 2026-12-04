@@ -1,5 +1,11 @@
 # LeetGitSync
 
+<p align="center">
+  <img src="public/icons/icon-128.png" width="112" alt="LeetGitSync logo">
+</p>
+
+<p align="center">LeetCode to GitHub automation extension</p>
+
 LeetGitSync is a browser extension that automatically saves accepted LeetCode solutions to a GitHub repository. It keeps your solution files and a generated README index up to date without requiring a separate server.
 
 ## Features

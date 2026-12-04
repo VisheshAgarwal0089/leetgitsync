@@ -43,7 +43,13 @@ export function App({ popup = false }) {
     finally { running.current = false; setBusy(false); }
   }
   return <main className={`app ${popup ? 'popup' : 'options'}`}>
-    <header><h1>LeetGitSync</h1><p className="muted">Your LeetCode solutions, connected to GitHub.</p></header>
+    <header className="brand-header">
+      <img className="brand-logo" src="/icons/icon-48.png" alt="" width="42" height="42" />
+      <div>
+        <h1>LeetGitSync</h1>
+        <p className="muted">Your LeetCode solutions, connected to GitHub.</p>
+      </div>
+    </header>
     {!state && <p role="status">Loading configuration…</p>}
     <Card className="panel">
       <h2>GitHub connection</h2>
